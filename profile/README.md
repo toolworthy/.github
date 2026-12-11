@@ -21,4 +21,5 @@
 - **X (Twitter)**: [https://x.com/toolworthyai](https://x.com/toolworthyai)
 - **Bluesky**: [https://bsky.app/profile/toolworthy.ai](https://bsky.app/profile/toolworthy.ai)
 - **YouTube**: [https://www.youtube.com/@toolworthyai](https://www.youtube.com/@toolworthyai)
+- **Crunchbase**: [https://www.crunchbase.com/organization/toolworthy](https://www.crunchbase.com/organization/toolworthy)
 - **Editorial & Support**: `support@toolworthy.ai`
