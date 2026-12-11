@@ -6,6 +6,7 @@
 
 ## Core Resources
 
+- **Open-Source AI Pricing Index (Weekly Sync)**: [toolworthy/ai-tool-pricing-index](https://github.com/toolworthy/ai-tool-pricing-index)
 - **AI Tools Directory**: [https://www.toolworthy.ai](https://www.toolworthy.ai)
 - **Side-by-Side Compare**: [https://www.toolworthy.ai/compare](https://www.toolworthy.ai/compare)
 - **Category Rankings**: [https://www.toolworthy.ai/ai-tool-rankings](https://www.toolworthy.ai/ai-tool-rankings)
